@@ -114,24 +114,6 @@ dashboard.example.com -> Nginx -> 127.0.0.1:8003
   <strong>Server Monitor - Energy tab</strong>
 </p>
 
-The first application published through this infrastructure is live at:
-
-```text
-https://app1.example.com
-```
-
-Future applications can be published with their own subdomains, for example:
-
-```text
-portfolio.example.com
-crm.example.com
-inventory.example.com
-api.example.com
-lab.example.com
-```
-
----
-
 ## Web App vs SaaS-Style App
 
 This deployment environment can host both regular web applications and SaaS-style applications.
@@ -464,16 +446,6 @@ Run:
 ```
 
 The app prompts for the server's local IP, SSH port, username, and password. Credentials are never saved in project files.
-
----
-
-## SSH Port Reference
-
-| Port | Purpose |
-|---|---|
-| `22` | SSH monitoring and admin access |
-| `80` | Local Nginx HTTP |
-| `443` | Public HTTPS handled by Cloudflare |
 
 ---
 
